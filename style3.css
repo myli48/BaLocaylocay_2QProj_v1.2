@@ -1,0 +1,224 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+#wrapper {
+  width: 80%;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* nav bar */
+
+#main-nav {
+  position: sticky;
+  top: 0;
+  background-color: #001f4d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo {
+  height: 40px;
+  width: auto;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+.nav-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-family: Arial, sans-serif;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #0055cc;
+}
+
+.nav-link.active {
+  background-color: #0077ff;
+}
+
+.discover-btn {
+  background-color: #0055cc;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease;
+}   
+
+.discover-btn:hover {
+  background-color: #0077ff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.discover-btn:active {
+  background-color: #003366;
+  transform: translateY(0) scale(1.0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* main content */
+
+main {
+  padding: 20px;
+  line-height: 1.6;
+}
+
+section,
+article {
+  margin-bottom: 25px;
+  background-color: #f9fbff;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 5px solid #003366;
+}
+
+h2 {
+  color: #003366;
+  border-bottom: 2px solid #003366;
+  padding-bottom: 5px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* news layout: 3 small items left + tall image right */
+
+.news-layout {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  background-color: #f9fbff;
+  border-radius: 6px;
+  border-left: 5px solid #003366;
+  margin-bottom: 25px;
+}
+
+.news-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.news-thumb {
+  width: 90px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+/* text + visit button wrapper */
+
+.news-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.news-item p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* visit buttons */
+
+/* visit buttons styled like Discover */
+.visit-btn {
+  align-self: flex-start;
+  background-color: #0055cc;      /* same base blue */
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  padding: 8px 18px;              /* a bit closer to Discover size */
+  border-radius: 8px;             /* same rounded corners */
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.25s ease,box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.visit-btn:hover {
+  background-color: #0077ff;      /* lighter blue on hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.visit-btn:active {
+  background-color: #003366;      /* dark blue when pressed */
+  transform: translateY(0) scale(1.0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* sidebar and footer */
+
+aside {
+  background-color: #f0f0f0;
+  padding: 15px;
+  border-top: 1px solid #ccc;
+  border-radius: 6px;
+  clear: both;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-style: italic;
+  border-radius: 0 0 8px 8px;
+}
+
